@@ -1,0 +1,9 @@
+myvenv311
+.ipynb_checkpoints
+.env
+test.py
+.idea
+__pycache__
+auth/__pycache__
+main/__pycache__
+translate/__pycache__
